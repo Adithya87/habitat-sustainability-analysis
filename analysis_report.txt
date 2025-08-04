@@ -1,0 +1,57 @@
+## DATASET SUMMARY
+Analysis Date: 2025-08-04 09:28
+
+### SPECIES/HABITAT DATA (CSV)
+- File Size: 1457.3 MB
+- Sample Shape: (1000, 50)
+- Columns: 50
+- Column Names: gbifID, datasetKey, occurrenceID, kingdom, phylum, class, order, family, genus, species...
+- Numeric Columns: 18
+- Categorical Columns: 32
+- Missing Values in Sample: 16450
+
+### HISTORICAL CLIMATE DATA (1970-2000)
+- Total Categories: 7
+- Total Files: 84
+- Categories:
+  * Avg Temp: 12 files
+    - Average value: -7.63
+  * Max Temp: 12 files
+    - Average value: -2.64
+  * Min Temp: 12 files
+    - Average value: -12.62
+  * Precipitation: 12 files
+    - Average value: 40.78
+  * Solar Radiation: 12 files
+    - Average value: 13739.32
+  * Water Vapour Pressure: 12 files
+    - Average value: 0.61
+  * Wind Speed: 12 files
+    - Average value: 3.65
+
+### FUTURE CLIMATE DATA
+- Total Files: 4
+- Files:
+  * bioclimatic variables.tif: mean=nan, range=[nan, nan]
+  * monthly avg max temp.tif: mean=nan, range=[nan, nan]
+  * monthly avg min temp.tif: mean=nan, range=[nan, nan]
+  * monthly total precipitation.tif: mean=nan, range=[nan, nan]
+
+### DATA QUALITY ASSESSMENT
+- Spatial Consistency:
+  * Unique grid shapes: 1 ([(1080, 2160)])
+  * Unique CRS: 1 (['EPSG:4326'])
+  * Unique resolutions: 1
+
+### RECOMMENDATIONS FOR FURTHER ANALYSIS
+1. **Temporal Analysis**: Compare historical (1970-2000) vs future climate projections
+2. **Spatial Analysis**: Identify climate change hotspots and stable areas
+3. **Habitat Modeling**: Use species data with climate variables for habitat suitability modeling
+4. **Vulnerability Assessment**: Identify species/habitats most at risk from climate change
+5. **Data Integration**: Combine CSV species data with spatial climate layers
+
+### TECHNICAL NOTES
+- Climate data source: WorldClim 2.1 (1970-2000 baseline)
+- Spatial resolution: ~10km (based on file naming)
+- Large CSV file requires chunked processing for full analysis
+- Geospatial analysis capabilities depend on rasterio/geopandas installation
